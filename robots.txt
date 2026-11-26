@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://symptom.hejmadi.com/sitemap.xml
